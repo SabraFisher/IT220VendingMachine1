@@ -10,7 +10,7 @@ namespace VendingMachine1
             Console.WriteLine("Welcome to the Free Vending Machine!");
             Console.WriteLine();
             Console.WriteLine("Please make a selection from the following options:");
-            string[] items = { "1. Soda", "2. Chips", "3. Candy", "4. Water", "5. Juice" };
+            string[] items = { "1. Soda", "2. Chips", "3. Candy", "4. Water", "5. Juice", "6. Oreo's", "7. Jerkey", "8. Coffee", "9. Bars" };
             foreach (var item in items)
             {
                 Console.WriteLine(item);
@@ -39,6 +39,19 @@ namespace VendingMachine1
                     break;
                 case "5":
                     VendJuice();
+                    break;
+                //New Vending Machine Items
+                case "6":
+                    VendOreos();
+                    break;
+                case "7":
+                    VendJerky();
+                    break;
+                case "8":
+                    VendCoffee();
+                    break;
+                case "9":
+                    VendBars();
                     break;
                 default:
                     HandleInvalidSelection();
@@ -79,6 +92,31 @@ namespace VendingMachine1
             Console.WriteLine();
         }
 
+
+        //New Vending Machine Items
+        private static void VendOreos()
+        {
+            Console.WriteLine("Vending Oreo's...");
+            Console.WriteLine();
+        }
+
+        private static void VendJerky()
+        {
+            Console.WriteLine("Vending Jerky...");
+            Console.WriteLine();
+        }
+
+        private static void VendCoffee()
+        {
+            Console.WriteLine("Vending Coffee...");
+            Console.WriteLine();
+        }
+
+        private static void VendBars()
+        {
+            Console.WriteLine("Vending Bars...");
+            Console.WriteLine();
+        }
         private static void HandleInvalidSelection()
         {
             Console.WriteLine("Invalid selection. Please try again.");
