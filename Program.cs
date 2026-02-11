@@ -10,7 +10,7 @@ namespace VendingMachine1
             Console.WriteLine("Welcome to the Free Vending Machine!");
             Console.WriteLine();
             Console.WriteLine("Please make a selection from the following options:");
-            string[] items = { "1. Soda", "2. Chips", "3. Candy", "4. Water", "5. Juice" };
+            string[] items = { "1. Soda", "2. Chips", "3. Candy", "4. Water", "5. Juice", "6. Jerky", "7. Tea", "8. Twinkies", "9. Coffee"};
             foreach (var item in items)
             {
                 Console.WriteLine(item);
@@ -39,6 +39,18 @@ namespace VendingMachine1
                     break;
                 case "5":
                     VendJuice();
+                    break;
+                case "6":
+                    Vendjerky();
+                    break;
+                case "7":
+                    VendTea();
+                    break;
+                case "8":
+                    VendTwinkies();
+                    break;
+                case "9":
+                    VendCoffee();
                     break;
                 default:
                     HandleInvalidSelection();
@@ -76,6 +88,26 @@ namespace VendingMachine1
         private static void VendJuice()
         {
             Console.WriteLine("Vending Juice...");
+            Console.WriteLine();
+        }
+        private static void Vendjerky()
+        {
+            Console.WriteLine("Vending Jerky...");
+            Console.WriteLine();
+        }
+        private static void VendTea()
+        {
+            Console.WriteLine("Vending Tea...");
+            Console.WriteLine();
+        }
+        private static void VendTwinkies()
+        {
+            Console.WriteLine("Vending Twinkies...");
+            Console.WriteLine();
+        }
+        private static void VendCoffee()
+        {
+            Console.WriteLine("Vending Coffee...");
             Console.WriteLine();
         }
 
